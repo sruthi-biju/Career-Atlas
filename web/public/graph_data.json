@@ -1,0 +1,2802 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2@321b1453a093b6ed637ddb765600dbdd288610c8",
+  "nodes": [
+    {
+      "id": "agricultural-and-food-scientist",
+      "title": "Agricultural and Food Scientist",
+      "type": "career",
+      "summary": "Improves crop yields, soil health, food safety, and nutrition to feed communities sustainably.",
+      "fields": {
+        "Stream After 10th": "Science (Biology, Chemistry).",
+        "What You Do": "Develop resilient farming methods, test food quality, and innovate packaged or organic food products.",
+        "Key Strengths": "Practical science mindset, sustainability focus, and problem-solving."
+      },
+      "references": [
+        {
+          "label": "Environmental Scientist",
+          "targets": [
+            "environmental-and-climate-scientist"
+          ]
+        },
+        {
+          "label": "Nutritionist",
+          "targets": [
+            "nutritionist-and-dietitian"
+          ]
+        },
+        {
+          "label": "Agri-Business Manager",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -4.7410101890563965,
+        1.3164199590682983,
+        1.4560999870300293
+      ],
+      "decentralizedPos": [
+        -1.0059399604797363,
+        6.143829822540283,
+        0.5676400065422058
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "ai-and-data-scientist",
+      "title": "AI and Data Scientist",
+      "type": "career",
+      "summary": "Trains intelligent systems and analyzes patterns in massive datasets to help organizations make smarter decisions.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics) or Commerce with Math.",
+        "What You Do": "Build machine learning models, visualize trends, and automate complex predictions.",
+        "Key Strengths": "Math/statistics comfort, curiosity, structured thinking, and coding."
+      },
+      "references": [
+        {
+          "label": "Software Developer",
+          "targets": [
+            "software-and-web-developer"
+          ]
+        },
+        {
+          "label": "Financial Analyst",
+          "targets": [
+            "investment-banker-and-financial-analyst"
+          ]
+        },
+        {
+          "label": "Robotics Engineer",
+          "targets": [
+            "robotics-and-automation-engineer"
+          ]
+        }
+      ],
+      "pos": [
+        1.0437400341033936,
+        -3.648900032043457,
+        0.5675299763679504
+      ],
+      "decentralizedPos": [
+        -6.970739841461182,
+        3.5784499645233154,
+        0.41624000668525696
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 5
+    },
+    {
+      "id": "animator-and-game-designer",
+      "title": "Animator and Game Designer",
+      "type": "career",
+      "summary": "Brings characters, worlds, and interactive games to life through motion, storytelling, and play mechanics.",
+      "fields": {
+        "Stream After 10th": "Any stream (Art/Design or Computer Science).",
+        "What You Do": "Create 2D/3D animations, design game levels and rules, and craft immersive visual effects.",
+        "Key Strengths": "Imagination, patience for frame-by-frame craft, storytelling, and visual timing."
+      },
+      "references": [
+        {
+          "label": "Illustrator",
+          "targets": [
+            "graphic-designer-and-illustrator"
+          ]
+        },
+        {
+          "label": "Film Editor",
+          "targets": [
+            "filmmaker-and-video-editor"
+          ]
+        },
+        {
+          "label": "Software Developer",
+          "targets": [
+            "software-and-web-developer"
+          ]
+        }
+      ],
+      "pos": [
+        2.025559902191162,
+        -3.373810052871704,
+        -3.5915400981903076
+      ],
+      "decentralizedPos": [
+        -5.886960029602051,
+        -3.1527700424194336,
+        -1.4511799812316895
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "architect-and-spatial-designer",
+      "title": "Architect and Spatial Designer",
+      "type": "career",
+      "summary": "Designs homes, museums, schools, and sustainable spaces that blend structural function with beauty.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics mandatory for B.Arch).",
+        "What You Do": "Sketch concepts, build 3D models, plan lighting and materials, and collaborate with engineers.",
+        "Key Strengths": "Artistic vision, spatial thinking, math/geometry comfort, and patience."
+      },
+      "references": [
+        {
+          "label": "Interior Designer",
+          "targets": [
+            "interior-and-industrial-product-designer"
+          ]
+        },
+        {
+          "label": "Urban Planner",
+          "targets": []
+        },
+        {
+          "label": "Civil Engineer",
+          "targets": [
+            "civil-and-structural-engineer"
+          ]
+        }
+      ],
+      "pos": [
+        5.363580226898193,
+        -3.837169885635376,
+        -0.9836699962615967
+      ],
+      "decentralizedPos": [
+        -4.92326021194458,
+        -3.2865500450134277,
+        -0.6982799768447876
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "armed-forces-and-defense-officer",
+      "title": "Armed Forces and Defense Officer",
+      "type": "career",
+      "summary": "Serves in the Army, Navy, or Air Force to protect national security and lead teams in challenging missions.",
+      "fields": {
+        "Stream After 10th": "Science (Physics & Math for Air Force/Navy) or any stream (for Army via NDA).",
+        "What You Do": "Lead soldiers, operate defense technology, manage logistics, and support disaster relief.",
+        "Key Strengths": "Courage, physical fitness, discipline, teamwork, and decisive leadership."
+      },
+      "references": [
+        {
+          "label": "Commercial Pilot",
+          "targets": [
+            "commercial-pilot-and-aviation"
+          ]
+        },
+        {
+          "label": "Merchant Navy Officer",
+          "targets": [
+            "merchant-navy-and-marine-officer"
+          ]
+        },
+        {
+          "label": "Disaster Management Specialist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        1.6187700033187866,
+        2.0359199047088623,
+        3.621119976043701
+      ],
+      "decentralizedPos": [
+        -0.8225600123405457,
+        -4.798810005187988,
+        1.7765400409698486
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 4
+    },
+    {
+      "id": "athlete-coach-and-sports-manager",
+      "title": "Athlete Coach and Sports Manager",
+      "type": "career",
+      "summary": "Competes in professional sports, trains athletes, or manages sports teams, fitness, and events.",
+      "fields": {
+        "Stream After 10th": "Any stream (Physical Education / Sports Science helpful).",
+        "What You Do": "Train daily, master strategy, coach players, or run sports academies and tournaments.",
+        "Key Strengths": "Discipline, physical resilience, teamwork, and competitive focus."
+      },
+      "references": [
+        {
+          "label": "Physiotherapist",
+          "targets": [
+            "physiotherapist-and-sports-rehab"
+          ]
+        },
+        {
+          "label": "Sports Journalist",
+          "targets": []
+        },
+        {
+          "label": "Event Manager",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -0.3493100106716156,
+        4.060739994049072,
+        1.6512800455093384
+      ],
+      "decentralizedPos": [
+        6.261620044708252,
+        2.764120101928711,
+        0.6761000156402588
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "biotechnologist-and-geneticist",
+      "title": "Biotechnologist and Geneticist",
+      "type": "career",
+      "summary": "Uses living cells, DNA, and biology to create better medicines, crops, vaccines, and sustainable materials.",
+      "fields": {
+        "Stream After 10th": "Science (Biology, Chemistry, Physics/Math).",
+        "What You Do": "Run lab experiments, analyze genetic sequences, and develop bio-based solutions.",
+        "Key Strengths": "Curiosity, lab discipline, analytical thinking, and patience."
+      },
+      "references": [
+        {
+          "label": "Microbiologist",
+          "targets": []
+        },
+        {
+          "label": "Food Scientist",
+          "targets": [
+            "agricultural-and-food-scientist"
+          ]
+        },
+        {
+          "label": "Forensic Scientist",
+          "targets": [
+            "forensic-scientist-and-crime-analyst"
+          ]
+        }
+      ],
+      "pos": [
+        -5.450109958648682,
+        0.7001699805259705,
+        -0.27566999197006226
+      ],
+      "decentralizedPos": [
+        5.018320083618164,
+        1.9450000524520874,
+        0.2064100056886673
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "chartered-accountant-and-auditor",
+      "title": "Chartered Accountant and Auditor",
+      "type": "career",
+      "summary": "Manages financial auditing, taxation, and accounting compliance for businesses and individuals.",
+      "fields": {
+        "Stream After 10th": "Commerce (Accountancy, Economics, Business Studies, Math).",
+        "What You Do": "Audit company finances, plan tax strategies, ensure legal compliance, and advise on financial health.",
+        "Key Strengths": "Numerical accuracy, ethics, patience with rules, and analytical discipline."
+      },
+      "references": [
+        {
+          "label": "Investment Banker",
+          "targets": [
+            "investment-banker-and-financial-analyst"
+          ]
+        },
+        {
+          "label": "Financial Planner",
+          "targets": []
+        },
+        {
+          "label": "Corporate Lawyer",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -1.8236600160598755,
+        -2.138780117034912,
+        0.34516000747680664
+      ],
+      "decentralizedPos": [
+        -0.021570000797510147,
+        4.977970123291016,
+        0.19279000163078308
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "chef-and-culinary-arts-specialist",
+      "title": "Chef and Culinary Arts Specialist",
+      "type": "career",
+      "summary": "Creates dishes, designs menus, and leads kitchens in restaurants, hotels, bakeries, or food startups.",
+      "fields": {
+        "Stream After 10th": "Any stream (Hotel Management / Culinary Arts).",
+        "What You Do": "Master cooking techniques, balance flavors, manage kitchen teams, and maintain food hygiene.",
+        "Key Strengths": "Creativity with flavors, stamina, teamwork under pressure, and attention to detail."
+      },
+      "references": [
+        {
+          "label": "Hotel Manager",
+          "targets": [
+            "hotel-and-hospitality-manager"
+          ]
+        },
+        {
+          "label": "Food Scientist",
+          "targets": [
+            "agricultural-and-food-scientist"
+          ]
+        },
+        {
+          "label": "Nutritionist",
+          "targets": [
+            "nutritionist-and-dietitian"
+          ]
+        },
+        {
+          "label": "Restaurant Entrepreneur",
+          "targets": []
+        }
+      ],
+      "pos": [
+        0.9080700278282166,
+        1.0748499631881714,
+        -1.4807100296020508
+      ],
+      "decentralizedPos": [
+        5.010499954223633,
+        -2.3956899642944336,
+        -0.44574999809265137
+      ],
+      "isMedoid": true,
+      "isHub": true,
+      "cluster": 0
+    },
+    {
+      "id": "civil-and-structural-engineer",
+      "title": "Civil and Structural Engineer",
+      "type": "career",
+      "summary": "Plans, designs, and supervises the construction of bridges, roads, buildings, dams, and smart cities.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics) or Polytechnic Diploma.",
+        "What You Do": "Calculate structural safety, manage construction sites, and build resilient public infrastructure.",
+        "Key Strengths": "Practical planning, math/physics, leadership on site, and accountability."
+      },
+      "references": [
+        {
+          "label": "Architect",
+          "targets": [
+            "architect-and-spatial-designer"
+          ]
+        },
+        {
+          "label": "Urban Planner",
+          "targets": []
+        },
+        {
+          "label": "Environmental Engineer",
+          "targets": []
+        }
+      ],
+      "pos": [
+        3.9574201107025146,
+        -4.613259792327881,
+        0.6122199892997742
+      ],
+      "decentralizedPos": [
+        -4.3725199699401855,
+        2.7184898853302,
+        0.4560999870300293
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 5
+    },
+    {
+      "id": "civil-services-and-public-administrator",
+      "title": "Civil Services and Public Administrator",
+      "type": "career",
+      "summary": "Implements government policies, manages public districts, and leads administrative services for society.",
+      "fields": {
+        "Stream After 10th": "Any stream (Humanities, Science, or Commerce).",
+        "What You Do": "Oversee public welfare programs, education, healthcare delivery, law and order, and disaster response.",
+        "Key Strengths": "Leadership, broad general knowledge, ethics, empathy, and resilience."
+      },
+      "references": [
+        {
+          "label": "Public Policy Analyst",
+          "targets": [
+            "public-policy-and-social-worker"
+          ]
+        },
+        {
+          "label": "Diplomat",
+          "targets": [
+            "diplomat-and-international-relations"
+          ]
+        },
+        {
+          "label": "Social Entrepreneur",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -2.0694100856781006,
+        -0.7367100119590759,
+        2.7124199867248535
+      ],
+      "decentralizedPos": [
+        -0.1044899970293045,
+        5.451059818267822,
+        0.9915500283241272
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "commercial-pilot-and-aviation",
+      "title": "Commercial Pilot and Aviation",
+      "type": "career",
+      "summary": "Flies passenger or cargo aircraft safely across domestic and international routes.",
+      "fields": {
+        "Stream After 10th": "Science (Physics and Mathematics mandatory).",
+        "What You Do": "Plan flight routes, monitor weather and cockpit instruments, communicate with air traffic control, and ensure passenger safety.",
+        "Key Strengths": "Situational awareness, quick calm decisions, discipline, and spatial orientation."
+      },
+      "references": [
+        {
+          "label": "Aerospace Engineer",
+          "targets": []
+        },
+        {
+          "label": "Air Traffic Controller",
+          "targets": []
+        },
+        {
+          "label": "Drone Operations Lead",
+          "targets": []
+        }
+      ],
+      "pos": [
+        3.013619899749756,
+        1.3334599733352661,
+        4.137919902801514
+      ],
+      "decentralizedPos": [
+        0.23118999600410461,
+        -5.329500198364258,
+        2.1669600009918213
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 4
+    },
+    {
+      "id": "cybersecurity-and-ethical-hacker",
+      "title": "Cybersecurity and Ethical Hacker",
+      "type": "career",
+      "summary": "Protects computers, banks, hospitals, and personal data from digital attacks and privacy breaches.",
+      "fields": {
+        "Stream After 10th": "Science (Math) or Computer Science / IT.",
+        "What You Do": "Test systems for vulnerabilities, monitor threats, and build strong digital defenses.",
+        "Key Strengths": "Investigative mindset, attention to detail, ethics, and creative problem-solving."
+      },
+      "references": [
+        {
+          "label": "Software Developer",
+          "targets": [
+            "software-and-web-developer"
+          ]
+        },
+        {
+          "label": "Forensic Analyst",
+          "targets": [
+            "forensic-scientist-and-crime-analyst"
+          ]
+        },
+        {
+          "label": "Network Architect",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -0.7506399750709534,
+        -4.670440196990967,
+        -1.2272800207138062
+      ],
+      "decentralizedPos": [
+        0.3404900133609772,
+        4.123740196228027,
+        -0.3377799987792969
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "dentist-and-oral-healthcare",
+      "title": "Dentist and Oral Healthcare",
+      "type": "career",
+      "summary": "Prevents, diagnoses, and treats issues affecting teeth, gums, and oral health.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Biology).",
+        "What You Do": "Perform dental checkups, root canals, braces/orthodontics, and restorative procedures.",
+        "Key Strengths": "Steady hands, attention to detail, patient communication, and visual precision."
+      },
+      "references": [
+        {
+          "label": "Doctor",
+          "targets": [
+            "doctor-medicine-and-surgery"
+          ]
+        },
+        {
+          "label": "Maxillofacial Surgeon",
+          "targets": []
+        },
+        {
+          "label": "Medical Technician",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -2.560659885406494,
+        6.616879940032959,
+        2.3239400386810303
+      ],
+      "decentralizedPos": [
+        5.722609996795654,
+        3.3871700763702393,
+        0.8400599956512451
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "diplomat-and-international-relations",
+      "title": "Diplomat and International Relations",
+      "type": "career",
+      "summary": "Represents one's country abroad, negotiates international treaties, and builds peaceful global cooperation.",
+      "fields": {
+        "Stream After 10th": "Humanities (Political Science, History, Economics) or any stream.",
+        "What You Do": "Handle foreign policy, trade negotiations, cultural exchange, and citizen support overseas.",
+        "Key Strengths": "Cultural sensitivity, communication, negotiation, and geopolitical awareness."
+      },
+      "references": [
+        {
+          "label": "Civil Servant",
+          "targets": [
+            "civil-services-and-public-administrator"
+          ]
+        },
+        {
+          "label": "Policy Researcher",
+          "targets": []
+        },
+        {
+          "label": "International Journalist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        0.8804699778556824,
+        0.6129199862480164,
+        3.863679885864258
+      ],
+      "decentralizedPos": [
+        -1.3803199529647827,
+        -5.8738298416137695,
+        1.959779977798462
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 4
+    },
+    {
+      "id": "doctor-medicine-and-surgery",
+      "title": "Doctor Medicine and Surgery",
+      "type": "career",
+      "summary": "Diagnoses illnesses, treats patients, and performs medical or surgical care in hospitals and clinics.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Biology).",
+        "What You Do": "Examine patients, order tests, prescribe treatments, and specialize in areas like pediatrics, surgery, or cardiology.",
+        "Key Strengths": "Empathy, calm under pressure, strong memory, patience, and lifelong learning."
+      },
+      "references": [
+        {
+          "label": "Dentist",
+          "targets": [
+            "dentist-and-oral-healthcare"
+          ]
+        },
+        {
+          "label": "Physiotherapist",
+          "targets": [
+            "physiotherapist-and-sports-rehab"
+          ]
+        },
+        {
+          "label": "Veterinarian",
+          "targets": [
+            "veterinarian-and-animal-care"
+          ]
+        },
+        {
+          "label": "Public Health Specialist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -3.4277000427246094,
+        5.545450210571289,
+        1.6919000148773193
+      ],
+      "decentralizedPos": [
+        5.511280059814453,
+        3.1260199546813965,
+        0.6859999895095825
+      ],
+      "isMedoid": false,
+      "isHub": true,
+      "cluster": 1
+    },
+    {
+      "id": "economist-and-market-researcher",
+      "title": "Economist and Market Researcher",
+      "type": "career",
+      "summary": "Studies how resources, money, jobs, and policies shape industries and everyday livelihoods.",
+      "fields": {
+        "Stream After 10th": "Commerce or Humanities with Economics and Mathematics.",
+        "What You Do": "Forecast economic trends, evaluate government or business policies, and analyze consumer behavior.",
+        "Key Strengths": "Analytical reasoning, curiosity about society and numbers, and clear writing."
+      },
+      "references": [
+        {
+          "label": "Data Analyst",
+          "targets": []
+        },
+        {
+          "label": "Public Policy Advisor",
+          "targets": [
+            "public-policy-and-social-worker"
+          ]
+        },
+        {
+          "label": "Financial Analyst",
+          "targets": [
+            "investment-banker-and-financial-analyst"
+          ]
+        }
+      ],
+      "pos": [
+        -3.431689977645874,
+        -1.2918200492858887,
+        1.8070199489593506
+      ],
+      "decentralizedPos": [
+        -0.5641499757766724,
+        5.263750076293945,
+        0.6860499978065491
+      ],
+      "isMedoid": false,
+      "isHub": true,
+      "cluster": 2
+    },
+    {
+      "id": "electrical-and-electronics-engineer",
+      "title": "Electrical and Electronics Engineer",
+      "type": "career",
+      "summary": "Works with power grids, renewable energy, circuit boards, semiconductors, and communication hardware.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics) or Polytechnic Diploma.",
+        "What You Do": "Design electronic circuits, develop clean power systems, and build embedded devices.",
+        "Key Strengths": "Analytical precision, curiosity about how devices work, and math comfort."
+      },
+      "references": [
+        {
+          "label": "Robotics Engineer",
+          "targets": [
+            "robotics-and-automation-engineer"
+          ]
+        },
+        {
+          "label": "Telecom Engineer",
+          "targets": []
+        },
+        {
+          "label": "Renewable Energy Specialist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        2.58735990524292,
+        -5.35906982421875,
+        0.42076000571250916
+      ],
+      "decentralizedPos": [
+        -5.594250202178955,
+        2.0534300804138184,
+        0.28536999225616455
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 5
+    },
+    {
+      "id": "entrepreneur-and-startup-founder",
+      "title": "Entrepreneur and Startup Founder",
+      "type": "career",
+      "summary": "Spots unmet problems in the world and builds a new business, product, or service from scratch.",
+      "fields": {
+        "Stream After 10th": "Any stream (Commerce, Science, or Humanities).",
+        "What You Do": "Validate customer ideas, build early prototypes, manage money, hire a team, and adapt quickly.",
+        "Key Strengths": "Initiative, resilience after setbacks, creative problem-solving, and leadership."
+      },
+      "references": [
+        {
+          "label": "Product Manager",
+          "targets": []
+        },
+        {
+          "label": "Freelance Consultant",
+          "targets": []
+        },
+        {
+          "label": "Business Strategist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        3.8117098808288574,
+        1.0564600229263306,
+        -0.4950700104236603
+      ],
+      "decentralizedPos": [
+        1.8799099922180176,
+        6.05610990524292,
+        -0.09071999788284302
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "environmental-and-climate-scientist",
+      "title": "Environmental and Climate Scientist",
+      "type": "career",
+      "summary": "Studies ecosystems, pollution, and climate change to protect nature and design sustainable policies.",
+      "fields": {
+        "Stream After 10th": "Science (Biology, Chemistry, Geography/Math).",
+        "What You Do": "Test air/water quality, assess environmental impact, and develop conservation or clean-energy plans.",
+        "Key Strengths": "Care for nature, fieldwork readiness, data analysis, and problem-solving."
+      },
+      "references": [
+        {
+          "label": "Agricultural Scientist",
+          "targets": [
+            "agricultural-and-food-scientist"
+          ]
+        },
+        {
+          "label": "Urban Planner",
+          "targets": []
+        },
+        {
+          "label": "Renewable Energy Specialist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -5.108719825744629,
+        -0.27046999335289,
+        1.5339200496673584
+      ],
+      "decentralizedPos": [
+        -1.1300100088119507,
+        5.60837984085083,
+        0.5939000248908997
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "fashion-and-textile-designer",
+      "title": "Fashion and Textile Designer",
+      "type": "career",
+      "summary": "Creates clothing, footwear, accessories, and sustainable fabrics reflecting culture, function, and style.",
+      "fields": {
+        "Stream After 10th": "Any stream (Design / Home Science / Arts).",
+        "What You Do": "Sketch collections, select textiles, drape patterns, and oversee garment production.",
+        "Key Strengths": "Trend intuition, color/fabric sense, sketching, and hands-on craft."
+      },
+      "references": [
+        {
+          "label": "Interior Designer",
+          "targets": [
+            "interior-and-industrial-product-designer"
+          ]
+        },
+        {
+          "label": "Brand Stylist",
+          "targets": []
+        },
+        {
+          "label": "Retail Merchandiser",
+          "targets": []
+        }
+      ],
+      "pos": [
+        5.425230026245117,
+        -2.266580104827881,
+        -1.3838000297546387
+      ],
+      "decentralizedPos": [
+        -4.905459880828857,
+        -2.8331100940704346,
+        -0.8137999773025513
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "filmmaker-and-video-editor",
+      "title": "Filmmaker and Video Editor",
+      "type": "career",
+      "summary": "Tells compelling visual stories through directing, cinematography, sound, and editing for cinema or digital media.",
+      "fields": {
+        "Stream After 10th": "Any stream (Humanities / Mass Media / Arts).",
+        "What You Do": "Write scripts, frame camera shots, direct actors, and shape pacing and emotion in the edit room.",
+        "Key Strengths": "Visual storytelling, teamwork, rhythm/timing, and creative vision."
+      },
+      "references": [
+        {
+          "label": "Animator",
+          "targets": [
+            "animator-and-game-designer"
+          ]
+        },
+        {
+          "label": "Photographer",
+          "targets": []
+        },
+        {
+          "label": "Journalist",
+          "targets": [
+            "writer-author-and-journalist"
+          ]
+        }
+      ],
+      "pos": [
+        1.0408300161361694,
+        -2.1114399433135986,
+        -4.104000091552734
+      ],
+      "decentralizedPos": [
+        -6.171249866485596,
+        -2.7883200645446777,
+        -1.5991300344467163
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "forensic-scientist-and-crime-analyst",
+      "title": "Forensic Scientist and Crime Analyst",
+      "type": "career",
+      "summary": "Applies chemistry, biology, and digital analysis to examine crime scene evidence for legal investigations.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Biology/Math).",
+        "What You Do": "Analyze DNA, fingerprints, toxicology samples, and digital traces to help courts uncover facts.",
+        "Key Strengths": "Extreme attention to detail, objectivity, integrity, and investigative curiosity."
+      },
+      "references": [
+        {
+          "label": "Criminologist",
+          "targets": []
+        },
+        {
+          "label": "Cyber Forensics Expert",
+          "targets": []
+        },
+        {
+          "label": "Analytical Chemist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -2.641050100326538,
+        -3.549420118331909,
+        -1.8670200109481812
+      ],
+      "decentralizedPos": [
+        5.703020095825195,
+        0.9091799855232239,
+        -0.18147000670433044
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "graphic-designer-and-illustrator",
+      "title": "Graphic Designer and Illustrator",
+      "type": "career",
+      "summary": "Communicates ideas visually through logos, posters, book illustrations, packaging, and digital art.",
+      "fields": {
+        "Stream After 10th": "Any stream (Fine Arts / Design).",
+        "What You Do": "Combine typography, color, and drawing to create memorable visual stories for brands and publications.",
+        "Key Strengths": "Visual creativity, color/composition sense, storytelling, and software craft."
+      },
+      "references": [
+        {
+          "label": "UI/UX Designer",
+          "targets": [
+            "ui-ux-and-digital-product-designer"
+          ]
+        },
+        {
+          "label": "Animator",
+          "targets": [
+            "animator-and-game-designer"
+          ]
+        },
+        {
+          "label": "Brand Strategist",
+          "targets": [
+            "marketing-and-brand-strategist"
+          ]
+        }
+      ],
+      "pos": [
+        3.9384000301361084,
+        -3.040030002593994,
+        -3.552180051803589
+      ],
+      "decentralizedPos": [
+        -5.334710121154785,
+        -3.056410074234009,
+        -1.4398200511932373
+      ],
+      "isMedoid": false,
+      "isHub": true,
+      "cluster": 3
+    },
+    {
+      "id": "hotel-and-hospitality-manager",
+      "title": "Hotel and Hospitality Manager",
+      "type": "career",
+      "summary": "Delivers memorable guest experiences across hotels, resorts, airlines, and international tourism.",
+      "fields": {
+        "Stream After 10th": "Any stream (Commerce / Humanities / Hospitality).",
+        "What You Do": "Oversee guest relations, events, resort operations, and multicultural hospitality teams.",
+        "Key Strengths": "Warm communication, calm problem-solving, cultural awareness, and organization."
+      },
+      "references": [
+        {
+          "label": "Chef",
+          "targets": [
+            "chef-and-culinary-arts-specialist"
+          ]
+        },
+        {
+          "label": "Event Manager",
+          "targets": []
+        },
+        {
+          "label": "Travel & Tourism Director",
+          "targets": []
+        }
+      ],
+      "pos": [
+        1.8867000341415405,
+        1.957069993019104,
+        -1.0722899436950684
+      ],
+      "decentralizedPos": [
+        5.947750091552734,
+        -1.5507700443267822,
+        -0.05460000038146973
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 0
+    },
+    {
+      "id": "human-resources-and-talent-lead",
+      "title": "Human Resources and Talent Lead",
+      "type": "career",
+      "summary": "Builds healthy workplace cultures by hiring, training, and supporting the people inside an organization.",
+      "fields": {
+        "Stream After 10th": "Commerce or Humanities (Psychology helpful).",
+        "What You Do": "Interview candidates, design learning programs, resolve workplace conflicts, and support employee growth.",
+        "Key Strengths": "People skills, emotional intelligence, fairness, and active listening."
+      },
+      "references": [
+        {
+          "label": "Organizational Psychologist",
+          "targets": [
+            "psychologist-and-mental-health-counselor"
+          ]
+        },
+        {
+          "label": "Corporate Trainer",
+          "targets": []
+        },
+        {
+          "label": "Operations Manager",
+          "targets": [
+            "supply-chain-and-operations-manager"
+          ]
+        }
+      ],
+      "pos": [
+        0.8044300079345703,
+        3.9604101181030273,
+        -0.5535600185394287
+      ],
+      "decentralizedPos": [
+        0.8651999831199646,
+        7.0359601974487305,
+        -0.11045999825000763
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "interior-and-industrial-product-designer",
+      "title": "Interior and Industrial Product Designer",
+      "type": "career",
+      "summary": "Designs everyday objects, furniture, gadgets, and indoor spaces to be comfortable, useful, and appealing.",
+      "fields": {
+        "Stream After 10th": "Any stream (Art/Design portfolio helpful).",
+        "What You Do": "Sketch prototypes, choose textures and ergonomics, and design rooms or physical products.",
+        "Key Strengths": "Aesthetic sensibility, empathy for users, sketching/3D skills, and practicality."
+      },
+      "references": [
+        {
+          "label": "Architect",
+          "targets": [
+            "architect-and-spatial-designer"
+          ]
+        },
+        {
+          "label": "UI/UX Designer",
+          "targets": [
+            "ui-ux-and-digital-product-designer"
+          ]
+        },
+        {
+          "label": "Fashion Designer",
+          "targets": [
+            "fashion-and-textile-designer"
+          ]
+        }
+      ],
+      "pos": [
+        5.138400077819824,
+        -4.10260009765625,
+        -2.3930699825286865
+      ],
+      "decentralizedPos": [
+        -4.988269805908203,
+        -3.363179922103882,
+        -1.105180025100708
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "investment-banker-and-financial-analyst",
+      "title": "Investment Banker and Financial Analyst",
+      "type": "career",
+      "summary": "Helps companies raise capital, value businesses, and make smart investment decisions in financial markets.",
+      "fields": {
+        "Stream After 10th": "Commerce with Math or Science with Math.",
+        "What You Do": "Analyze stock markets, build financial models, and advise on mergers and investments.",
+        "Key Strengths": "Quantitative sharpness, comfort with fast-paced decisions, and strategic thinking."
+      },
+      "references": [
+        {
+          "label": "Chartered Accountant",
+          "targets": [
+            "chartered-accountant-and-auditor"
+          ]
+        },
+        {
+          "label": "Economist",
+          "targets": [
+            "economist-and-market-researcher"
+          ]
+        },
+        {
+          "label": "Actuary",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -1.1470199823379517,
+        -1.0352400541305542,
+        0.1506199985742569
+      ],
+      "decentralizedPos": [
+        0.20674000680446625,
+        5.350329875946045,
+        0.12714999914169312
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "lawyer-and-legal-advocate",
+      "title": "Lawyer and Legal Advocate",
+      "type": "career",
+      "summary": "Represents clients in court, drafts legal agreements, and defends rights across civil, criminal, or corporate law.",
+      "fields": {
+        "Stream After 10th": "Any stream (Humanities, Commerce, or Science) leading to a 5-year integrated law degree.",
+        "What You Do": "Research laws, build persuasive arguments, negotiate contracts, and argue cases before judges.",
+        "Key Strengths": "Critical reading, public speaking, logical reasoning, and persuasive writing."
+      },
+      "references": [
+        {
+          "label": "Judge",
+          "targets": []
+        },
+        {
+          "label": "Corporate Legal Advisor",
+          "targets": []
+        },
+        {
+          "label": "Policy Analyst",
+          "targets": []
+        },
+        {
+          "label": "Journalist",
+          "targets": [
+            "writer-author-and-journalist"
+          ]
+        }
+      ],
+      "pos": [
+        -1.9460099935531616,
+        -2.4549200534820557,
+        -1.279770016670227
+      ],
+      "decentralizedPos": [
+        -0.0628499984741211,
+        4.871300220489502,
+        -0.3554899990558624
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "marketing-and-brand-strategist",
+      "title": "Marketing and Brand Strategist",
+      "type": "career",
+      "summary": "Understands human psychology and culture to position products, build loyal audiences, and grow brands.",
+      "fields": {
+        "Stream After 10th": "Commerce, Humanities, or any stream.",
+        "What You Do": "Plan ad campaigns, research customer needs, manage digital storytelling, and launch products.",
+        "Key Strengths": "Creativity, empathy for customers, persuasive communication, and trend awareness."
+      },
+      "references": [
+        {
+          "label": "Graphic Designer",
+          "targets": [
+            "graphic-designer-and-illustrator"
+          ]
+        },
+        {
+          "label": "Content Creator",
+          "targets": []
+        },
+        {
+          "label": "Product Manager",
+          "targets": []
+        }
+      ],
+      "pos": [
+        4.320919990539551,
+        1.395419955253601,
+        -1.312940001487732
+      ],
+      "decentralizedPos": [
+        -5.224279880523682,
+        -1.775879979133606,
+        -0.7933499813079834
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "mechanical-and-automotive-engineer",
+      "title": "Mechanical and Automotive Engineer",
+      "type": "career",
+      "summary": "Designs, tests, and manufactures engines, electric vehicles, machines, and thermal systems.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics) or Polytechnic Diploma.",
+        "What You Do": "Create 3D CAD models, test prototypes, improve energy efficiency, and oversee manufacturing.",
+        "Key Strengths": "Spatial visualization, physics intuition, practical problem-solving."
+      },
+      "references": [
+        {
+          "label": "Robotics Engineer",
+          "targets": [
+            "robotics-and-automation-engineer"
+          ]
+        },
+        {
+          "label": "Aerospace Engineer",
+          "targets": []
+        },
+        {
+          "label": "Industrial Product Designer",
+          "targets": [
+            "interior-and-industrial-product-designer"
+          ]
+        }
+      ],
+      "pos": [
+        3.1339399814605713,
+        -4.052509784698486,
+        1.5676100254058838
+      ],
+      "decentralizedPos": [
+        -5.106840133666992,
+        3.2185299396514893,
+        1.3080500364303589
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 5
+    },
+    {
+      "id": "merchant-navy-and-marine-officer",
+      "title": "Merchant Navy and Marine Officer",
+      "type": "career",
+      "summary": "Navigates massive cargo ships or maintains marine engines across global ocean trade routes.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics).",
+        "What You Do": "Manage ship navigation, cargo operations, or onboard power and propulsion systems at sea.",
+        "Key Strengths": "Adventurous spirit, discipline, teamwork, and adaptability."
+      },
+      "references": [
+        {
+          "label": "Marine Engineer",
+          "targets": []
+        },
+        {
+          "label": "Naval Architect",
+          "targets": []
+        },
+        {
+          "label": "Logistics Manager",
+          "targets": []
+        }
+      ],
+      "pos": [
+        3.5553600788116455,
+        0.7303699851036072,
+        2.891900062561035
+      ],
+      "decentralizedPos": [
+        0.6404600143432617,
+        -5.785099983215332,
+        1.225640058517456
+      ],
+      "isMedoid": false,
+      "isHub": true,
+      "cluster": 4
+    },
+    {
+      "id": "musician-and-sound-engineer",
+      "title": "Musician and Sound Engineer",
+      "type": "career",
+      "summary": "Composes, performs, or produces music and audio for concerts, films, podcasts, and games.",
+      "fields": {
+        "Stream After 10th": "Any stream (Music / Arts / Physics for acoustics).",
+        "What You Do": "Play instruments, compose melodies, mix studio tracks, or design immersive sound effects.",
+        "Key Strengths": "Musical ear, discipline in practice, emotional expression, and technical audio curiosity."
+      },
+      "references": [
+        {
+          "label": "Filmmaker",
+          "targets": [
+            "filmmaker-and-video-editor"
+          ]
+        },
+        {
+          "label": "Event Manager",
+          "targets": []
+        },
+        {
+          "label": "Performing Artist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        1.8673800230026245,
+        -0.9172499775886536,
+        -3.192460060119629
+      ],
+      "decentralizedPos": [
+        5.9292402267456055,
+        -4.303549766540527,
+        -2.0851099491119385
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 0
+    },
+    {
+      "id": "nurse-and-patient-care-specialist",
+      "title": "Nurse and Patient Care Specialist",
+      "type": "career",
+      "summary": "Provides frontline medical care, recovery support, and patient advocacy across hospitals and communities.",
+      "fields": {
+        "Stream After 10th": "Science (Biology preferred) or Vocational Healthcare.",
+        "What You Do": "Monitor patient vitals, administer medications, assist in surgeries, and support families.",
+        "Key Strengths": "Compassion, resilience, teamwork, and sharp observation."
+      },
+      "references": [
+        {
+          "label": "Midwife",
+          "targets": []
+        },
+        {
+          "label": "Paramedic",
+          "targets": []
+        },
+        {
+          "label": "Healthcare Administrator",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -3.494420051574707,
+        4.613230228424072,
+        2.9273500442504883
+      ],
+      "decentralizedPos": [
+        5.495009899139404,
+        2.898789882659912,
+        0.9871399998664856
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "nutritionist-and-dietitian",
+      "title": "Nutritionist and Dietitian",
+      "type": "career",
+      "summary": "Guides people on healthy eating, clinical recovery diets, and sports nutrition using food science.",
+      "fields": {
+        "Stream After 10th": "Science (Biology, Chemistry) or Home Science.",
+        "What You Do": "Create personalized meal plans for health goals, hospitals, or athletes.",
+        "Key Strengths": "Science-backed empathy, practical coaching, and interest in food and health."
+      },
+      "references": [
+        {
+          "label": "Food Scientist",
+          "targets": [
+            "agricultural-and-food-scientist"
+          ]
+        },
+        {
+          "label": "Chef",
+          "targets": [
+            "chef-and-culinary-arts-specialist"
+          ]
+        },
+        {
+          "label": "Physiotherapist",
+          "targets": [
+            "physiotherapist-and-sports-rehab"
+          ]
+        },
+        {
+          "label": "Doctor",
+          "targets": [
+            "doctor-medicine-and-surgery"
+          ]
+        }
+      ],
+      "pos": [
+        -3.446549892425537,
+        2.811739921569824,
+        0.7188900113105774
+      ],
+      "decentralizedPos": [
+        5.506680011749268,
+        2.4596900939941406,
+        0.4488300085067749
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "pharmacist-and-drug-researcher",
+      "title": "Pharmacist and Drug Researcher",
+      "type": "career",
+      "summary": "Ensures safe medication use and helps formulate, test, and manufacture life-saving medicines.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Biology or Math).",
+        "What You Do": "Dispense prescriptions, advise on drug interactions, or work in pharmaceutical R&D and quality control.",
+        "Key Strengths": "Accuracy, chemistry interest, ethics, and methodical thinking."
+      },
+      "references": [
+        {
+          "label": "Biotechnologist",
+          "targets": [
+            "biotechnologist-and-geneticist"
+          ]
+        },
+        {
+          "label": "Clinical Research Associate",
+          "targets": []
+        },
+        {
+          "label": "Toxicologist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -3.894360065460205,
+        6.300739765167236,
+        3.0223500728607178
+      ],
+      "decentralizedPos": [
+        5.3975300788879395,
+        3.310120105743408,
+        1.0102900266647339
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "physiotherapist-and-sports-rehab",
+      "title": "Physiotherapist and Sports Rehab",
+      "type": "career",
+      "summary": "Helps people recover movement, strength, and mobility after injuries, surgeries, or chronic pain.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Biology).",
+        "What You Do": "Design exercise therapy plans, treat sports injuries, and guide physical rehabilitation.",
+        "Key Strengths": "Encouraging personality, anatomy knowledge, hands-on care, and patience."
+      },
+      "references": [
+        {
+          "label": "Sports Scientist",
+          "targets": []
+        },
+        {
+          "label": "Occupational Therapist",
+          "targets": []
+        },
+        {
+          "label": "Fitness Coach",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -1.4259599447250366,
+        5.45527982711792,
+        1.8157800436019897
+      ],
+      "decentralizedPos": [
+        5.999189853668213,
+        3.1040399074554443,
+        0.7161999940872192
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "psychologist-and-mental-health-counselor",
+      "title": "Psychologist and Mental Health Counselor",
+      "type": "career",
+      "summary": "Helps individuals understand emotions, overcome challenges, and build healthier lives and relationships.",
+      "fields": {
+        "Stream After 10th": "Humanities (Psychology) or Science.",
+        "What You Do": "Listen without judgment, conduct therapy or assessments, and guide mental well-being.",
+        "Key Strengths": "Deep empathy, patience, active listening, and emotional maturity."
+      },
+      "references": [
+        {
+          "label": "Social Worker",
+          "targets": [
+            "public-policy-and-social-worker"
+          ]
+        },
+        {
+          "label": "HR Specialist",
+          "targets": [
+            "human-resources-and-talent-lead"
+          ]
+        },
+        {
+          "label": "Educator",
+          "targets": [
+            "teacher-professor-and-educator"
+          ]
+        },
+        {
+          "label": "Doctor (Psychiatrist)",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -1.2642099857330322,
+        5.514860153198242,
+        0.1729000061750412
+      ],
+      "decentralizedPos": [
+        6.0386199951171875,
+        3.1185600757598877,
+        0.31575000286102295
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "public-policy-and-social-worker",
+      "title": "Public Policy and Social Worker",
+      "type": "career",
+      "summary": "Works with communities, NGOs, and governments to solve poverty, education gaps, and social inequality.",
+      "fields": {
+        "Stream After 10th": "Humanities (Sociology, Political Science, Psychology) or any stream.",
+        "What You Do": "Research grassroots problems, run community programs, and design fairer public policies.",
+        "Key Strengths": "Empathy, grassroots listening, communication, and commitment to impact."
+      },
+      "references": [
+        {
+          "label": "Civil Servant",
+          "targets": [
+            "civil-services-and-public-administrator"
+          ]
+        },
+        {
+          "label": "Psychologist",
+          "targets": [
+            "psychologist-and-mental-health-counselor"
+          ]
+        },
+        {
+          "label": "Sustainability Consultant",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -2.9550299644470215,
+        -0.24323000013828278,
+        3.0081698894500732
+      ],
+      "decentralizedPos": [
+        -0.4033200144767761,
+        5.617569923400879,
+        1.0913399457931519
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 2
+    },
+    {
+      "id": "robotics-and-automation-engineer",
+      "title": "Robotics and Automation Engineer",
+      "type": "career",
+      "summary": "Designs smart machines, drones, and automated systems that sense, decide, and act in the physical world.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Mathematics).",
+        "What You Do": "Combine mechanics, electronics, and code to build robots for factories, healthcare, or exploration.",
+        "Key Strengths": "Hands-on building, systems thinking, math/physics fluency, and patience."
+      },
+      "references": [
+        {
+          "label": "Mechanical Engineer",
+          "targets": [
+            "mechanical-and-automotive-engineer"
+          ]
+        },
+        {
+          "label": "Electronics/IoT Engineer",
+          "targets": [
+            "electrical-and-electronics-engineer"
+          ]
+        },
+        {
+          "label": "Aerospace Engineer",
+          "targets": []
+        }
+      ],
+      "pos": [
+        2.4545400142669678,
+        -4.818270206451416,
+        0.012620000168681145
+      ],
+      "decentralizedPos": [
+        -5.7126898765563965,
+        2.535680055618286,
+        -0.07858999818563461
+      ],
+      "isMedoid": false,
+      "isHub": true,
+      "cluster": 5
+    },
+    {
+      "id": "software-and-web-developer",
+      "title": "Software and Web Developer",
+      "type": "career",
+      "summary": "Builds apps, websites, and digital tools that power everyday communication, work, and entertainment.",
+      "fields": {
+        "Stream After 10th": "Science (Math) or Computer Applications / Vocational IT.",
+        "What You Do": "Write code, design databases, test features, and solve user problems with software.",
+        "Key Strengths": "Logical thinking, persistence in debugging, creativity, and continuous learning."
+      },
+      "references": [
+        {
+          "label": "AI/ML Engineer",
+          "targets": [
+            "ai-and-data-scientist"
+          ]
+        },
+        {
+          "label": "Game Developer",
+          "targets": []
+        },
+        {
+          "label": "Cybersecurity Analyst",
+          "targets": [
+            "cybersecurity-and-ethical-hacker"
+          ]
+        }
+      ],
+      "pos": [
+        2.112230062484741,
+        -4.975560188293457,
+        -1.96042001247406
+      ],
+      "decentralizedPos": [
+        -6.017940044403076,
+        2.3954200744628906,
+        -1.8380199670791626
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 5
+    },
+    {
+      "id": "stream-guide-commerce-and-economics",
+      "title": "Commerce and Economics",
+      "type": "guide",
+      "summary": "Explains what choosing Commerce after 10th opens up—finance, accounting, business strategy, startups, and economics.",
+      "fields": {
+        "Best Fit": "Students interested in how businesses grow, how money works, and organizing people or markets.",
+        "Tip": "Keeping Mathematics in 11th–12th unlocks Finance, Economics, Data Analytics, and Management programs."
+      },
+      "references": [
+        {
+          "label": "Chartered Accountant",
+          "targets": [
+            "chartered-accountant-and-auditor"
+          ]
+        },
+        {
+          "label": "Investment Banker",
+          "targets": [
+            "investment-banker-and-financial-analyst"
+          ]
+        },
+        {
+          "label": "Marketing Strategist",
+          "targets": [
+            "marketing-and-brand-strategist"
+          ]
+        },
+        {
+          "label": "Entrepreneur",
+          "targets": [
+            "entrepreneur-and-startup-founder"
+          ]
+        }
+      ],
+      "pos": [
+        -2.5298500061035156,
+        -0.1180500015616417,
+        -1.0958800315856934
+      ],
+      "decentralizedPos": [
+        1.3128199577331543,
+        2.0315001010894775,
+        0.531790018081665
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": null
+    },
+    {
+      "id": "stream-guide-humanities-and-arts",
+      "title": "Humanities and Arts",
+      "type": "guide",
+      "summary": "Explains what choosing Humanities after 10th opens up—law, psychology, civil services, journalism, design, and policy.",
+      "fields": {
+        "Best Fit": "Students curious about human behavior, society, writing, justice, culture, and communication.",
+        "Keeps Open": "Law, Psychology, Civil Services, Media, Design, Teaching, and Management."
+      },
+      "references": [
+        {
+          "label": "Lawyer",
+          "targets": [
+            "lawyer-and-legal-advocate"
+          ]
+        },
+        {
+          "label": "Psychologist",
+          "targets": [
+            "psychologist-and-mental-health-counselor"
+          ]
+        },
+        {
+          "label": "Civil Servant",
+          "targets": [
+            "civil-services-and-public-administrator"
+          ]
+        },
+        {
+          "label": "Writer",
+          "targets": [
+            "writer-author-and-journalist"
+          ]
+        },
+        {
+          "label": "Graphic Designer",
+          "targets": [
+            "graphic-designer-and-illustrator"
+          ]
+        }
+      ],
+      "pos": [
+        -2.3850300312042236,
+        0.23196999728679657,
+        -2.9434800148010254
+      ],
+      "decentralizedPos": [
+        -1.7278000116348267,
+        1.6055400371551514,
+        0.48423001170158386
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": null
+    },
+    {
+      "id": "stream-guide-science-pcm-and-pcb",
+      "title": "Science PCM and PCB",
+      "type": "guide",
+      "summary": "Explains what choosing Science after 10th opens up—from engineering and aviation (PCM) to medicine and biotech (PCB).",
+      "fields": {
+        "Best Fit": "Students curious about how nature, machines, health, or math work and willing to handle analytical rigor.",
+        "Keeps Open": "Engineering, Medicine, Architecture, Research, plus Commerce/Law/Design options later."
+      },
+      "references": [
+        {
+          "label": "Doctor",
+          "targets": [
+            "doctor-medicine-and-surgery"
+          ]
+        },
+        {
+          "label": "Robotics Engineer",
+          "targets": [
+            "robotics-and-automation-engineer"
+          ]
+        },
+        {
+          "label": "Pilot",
+          "targets": [
+            "commercial-pilot-and-aviation"
+          ]
+        },
+        {
+          "label": "Biotechnologist",
+          "targets": [
+            "biotechnologist-and-geneticist"
+          ]
+        },
+        {
+          "label": "Architect",
+          "targets": [
+            "architect-and-spatial-designer"
+          ]
+        }
+      ],
+      "pos": [
+        -4.115449905395508,
+        0.5777400135993958,
+        -1.6198400259017944
+      ],
+      "decentralizedPos": [
+        -1.465790033340454,
+        -1.3414499759674072,
+        0.6513000130653381
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": null
+    },
+    {
+      "id": "stream-guide-vocational-polytechnic-and-skill-tracks",
+      "title": "Vocational Polytechnic and Skill Tracks",
+      "type": "guide",
+      "summary": "Explains practical, skill-first paths after 10th—polytechnic diplomas, culinary arts, design, IT, and hands-on trades.",
+      "fields": {
+        "Best Fit": "Learners who prefer building, cooking, designing, or coding directly rather than purely textbook theory.",
+        "Advantage": "Faster entry into real workshops, studios, and apprenticeships with options to earn degrees later."
+      },
+      "references": [
+        {
+          "label": "Chef",
+          "targets": [
+            "chef-and-culinary-arts-specialist"
+          ]
+        },
+        {
+          "label": "Software Developer",
+          "targets": [
+            "software-and-web-developer"
+          ]
+        },
+        {
+          "label": "Civil/Mechanical Diploma Engineer",
+          "targets": [
+            "civil-and-structural-engineer",
+            "mechanical-and-automotive-engineer"
+          ]
+        },
+        {
+          "label": "Fashion Designer",
+          "targets": [
+            "fashion-and-textile-designer"
+          ]
+        }
+      ],
+      "pos": [
+        -1.9023499488830566,
+        1.3870799541473389,
+        -1.879140019416809
+      ],
+      "decentralizedPos": [
+        0.8550900220870972,
+        -1.1769299507141113,
+        0.506659984588623
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": null
+    },
+    {
+      "id": "supply-chain-and-operations-manager",
+      "title": "Supply Chain and Operations Manager",
+      "type": "career",
+      "summary": "Coordinates how raw materials, factories, warehouses, and delivery networks move products worldwide.",
+      "fields": {
+        "Stream After 10th": "Commerce or Science.",
+        "What You Do": "Optimize inventory, reduce shipping delays, manage vendors, and keep operations running smoothly.",
+        "Key Strengths": "Organizational skill, calm problem-solving, analytical planning."
+      },
+      "references": [
+        {
+          "label": "Industrial Engineer",
+          "targets": []
+        },
+        {
+          "label": "Merchant Navy Officer",
+          "targets": [
+            "merchant-navy-and-marine-officer"
+          ]
+        },
+        {
+          "label": "Retail Manager",
+          "targets": []
+        }
+      ],
+      "pos": [
+        4.469749927520752,
+        0.8261399865150452,
+        1.184209942817688
+      ],
+      "decentralizedPos": [
+        1.3312400579452515,
+        -5.71274995803833,
+        -0.06445000320672989
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 4
+    },
+    {
+      "id": "teacher-professor-and-educator",
+      "title": "Teacher Professor and Educator",
+      "type": "career",
+      "summary": "Shapes future generations by explaining ideas clearly, mentoring curiosity, and inspiring lifelong learners.",
+      "fields": {
+        "Stream After 10th": "Any stream matching the subject you love (Science, Humanities, Commerce, Arts).",
+        "What You Do": "Design lessons, guide students through tough concepts, and nurture confidence.",
+        "Key Strengths": "Patience, clear communication, subject passion, and empathy."
+      },
+      "references": [
+        {
+          "label": "Curriculum Designer",
+          "targets": []
+        },
+        {
+          "label": "Psychologist",
+          "targets": [
+            "psychologist-and-mental-health-counselor"
+          ]
+        },
+        {
+          "label": "Educational Content Creator",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -0.5634599924087524,
+        3.9592199325561523,
+        -1.7889399528503418
+      ],
+      "decentralizedPos": [
+        -6.6344099044799805,
+        -1.0356999635696411,
+        -0.9307699799537659
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "ui-ux-and-digital-product-designer",
+      "title": "UI/UX and Digital Product Designer",
+      "type": "career",
+      "summary": "Designs how apps, websites, and digital tools look and feel so anyone can use them easily.",
+      "fields": {
+        "Stream After 10th": "Any stream (Design, Humanities, or Science).",
+        "What You Do": "Research user habits, wireframe screens, build interactive prototypes, and test usability.",
+        "Key Strengths": "Empathy, visual clarity, structured problem-solving, and curiosity."
+      },
+      "references": [
+        {
+          "label": "Graphic Designer",
+          "targets": [
+            "graphic-designer-and-illustrator"
+          ]
+        },
+        {
+          "label": "Frontend Developer",
+          "targets": [
+            "software-and-web-developer"
+          ]
+        },
+        {
+          "label": "Product Manager",
+          "targets": []
+        }
+      ],
+      "pos": [
+        4.193349838256836,
+        -4.3518900871276855,
+        -3.1393699645996094
+      ],
+      "decentralizedPos": [
+        -5.261109828948975,
+        -3.435149908065796,
+        -1.320639967918396
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    },
+    {
+      "id": "veterinarian-and-animal-care",
+      "title": "Veterinarian and Animal Care",
+      "type": "career",
+      "summary": "Treats illnesses and injuries in pets, livestock, and wildlife while protecting animal welfare.",
+      "fields": {
+        "Stream After 10th": "Science (Physics, Chemistry, Biology).",
+        "What You Do": "Perform checkups, vaccinations, and surgeries on animals, or work in wildlife conservation and dairy health.",
+        "Key Strengths": "Love for animals, calm handling, observational skill, and adaptability."
+      },
+      "references": [
+        {
+          "label": "Wildlife Biologist",
+          "targets": []
+        },
+        {
+          "label": "Zoologist",
+          "targets": []
+        },
+        {
+          "label": "Marine Biologist",
+          "targets": []
+        }
+      ],
+      "pos": [
+        -4.43011999130249,
+        5.961030006408691,
+        2.4103798866271973
+      ],
+      "decentralizedPos": [
+        5.266940116882324,
+        3.2273099422454834,
+        0.8611299991607666
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 1
+    },
+    {
+      "id": "writer-author-and-journalist",
+      "title": "Writer Author and Journalist",
+      "type": "career",
+      "summary": "Informs, investigates, and moves readers through books, news reporting, scripts, and editorial storytelling.",
+      "fields": {
+        "Stream After 10th": "Humanities (English, History, Political Science) or any stream.",
+        "What You Do": "Interview people, verify facts, write articles or stories, and shape public conversation.",
+        "Key Strengths": "Curiosity, clear writing, empathy, and courage to ask sharp questions."
+      },
+      "references": [
+        {
+          "label": "Lawyer",
+          "targets": [
+            "lawyer-and-legal-advocate"
+          ]
+        },
+        {
+          "label": "Content Strategist",
+          "targets": []
+        },
+        {
+          "label": "Filmmaker",
+          "targets": [
+            "filmmaker-and-video-editor"
+          ]
+        },
+        {
+          "label": "Public Policy Analyst",
+          "targets": [
+            "public-policy-and-social-worker"
+          ]
+        }
+      ],
+      "pos": [
+        -1.6979700326919556,
+        -2.058150053024292,
+        -3.435760021209717
+      ],
+      "decentralizedPos": [
+        -6.961949825286865,
+        -2.772939920425415,
+        -1.406209945678711
+      ],
+      "isMedoid": false,
+      "isHub": false,
+      "cluster": 3
+    }
+  ],
+  "clusters": [
+    {
+      "hub": "chef-and-culinary-arts-specialist",
+      "size": 3
+    },
+    {
+      "hub": "doctor-medicine-and-surgery",
+      "size": 11
+    },
+    {
+      "hub": "economist-and-market-researcher",
+      "size": 11
+    },
+    {
+      "hub": "graphic-designer-and-illustrator",
+      "size": 10
+    },
+    {
+      "hub": "merchant-navy-and-marine-officer",
+      "size": 5
+    },
+    {
+      "hub": "robotics-and-automation-engineer",
+      "size": 6
+    }
+  ],
+  "topologies": {
+    "centralized": [
+      [
+        "chef-and-culinary-arts-specialist",
+        "agricultural-and-food-scientist"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "ai-and-data-scientist"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "animator-and-game-designer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "architect-and-spatial-designer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "armed-forces-and-defense-officer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "athlete-coach-and-sports-manager"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "biotechnologist-and-geneticist"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "chartered-accountant-and-auditor"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "civil-and-structural-engineer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "civil-services-and-public-administrator"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "commercial-pilot-and-aviation"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "cybersecurity-and-ethical-hacker"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "dentist-and-oral-healthcare"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "diplomat-and-international-relations"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "doctor-medicine-and-surgery"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "economist-and-market-researcher"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "electrical-and-electronics-engineer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "entrepreneur-and-startup-founder"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "environmental-and-climate-scientist"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "fashion-and-textile-designer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "filmmaker-and-video-editor"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "forensic-scientist-and-crime-analyst"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "graphic-designer-and-illustrator"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "hotel-and-hospitality-manager"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "human-resources-and-talent-lead"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "interior-and-industrial-product-designer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "investment-banker-and-financial-analyst"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "lawyer-and-legal-advocate"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "marketing-and-brand-strategist"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "mechanical-and-automotive-engineer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "merchant-navy-and-marine-officer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "musician-and-sound-engineer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "nurse-and-patient-care-specialist"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "nutritionist-and-dietitian"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "pharmacist-and-drug-researcher"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "physiotherapist-and-sports-rehab"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "psychologist-and-mental-health-counselor"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "public-policy-and-social-worker"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "robotics-and-automation-engineer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "software-and-web-developer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "stream-guide-commerce-and-economics"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "stream-guide-humanities-and-arts"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "stream-guide-science-pcm-and-pcb"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "stream-guide-vocational-polytechnic-and-skill-tracks"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "supply-chain-and-operations-manager"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "teacher-professor-and-educator"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "ui-ux-and-digital-product-designer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "veterinarian-and-animal-care"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "writer-author-and-journalist"
+      ]
+    ],
+    "decentralized": [
+      [
+        "chef-and-culinary-arts-specialist",
+        "hotel-and-hospitality-manager"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "musician-and-sound-engineer"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "athlete-coach-and-sports-manager"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "biotechnologist-and-geneticist"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "dentist-and-oral-healthcare"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "forensic-scientist-and-crime-analyst"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "nurse-and-patient-care-specialist"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "nutritionist-and-dietitian"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "pharmacist-and-drug-researcher"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "physiotherapist-and-sports-rehab"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "psychologist-and-mental-health-counselor"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "veterinarian-and-animal-care"
+      ],
+      [
+        "economist-and-market-researcher",
+        "agricultural-and-food-scientist"
+      ],
+      [
+        "economist-and-market-researcher",
+        "chartered-accountant-and-auditor"
+      ],
+      [
+        "economist-and-market-researcher",
+        "civil-services-and-public-administrator"
+      ],
+      [
+        "economist-and-market-researcher",
+        "cybersecurity-and-ethical-hacker"
+      ],
+      [
+        "economist-and-market-researcher",
+        "entrepreneur-and-startup-founder"
+      ],
+      [
+        "economist-and-market-researcher",
+        "environmental-and-climate-scientist"
+      ],
+      [
+        "economist-and-market-researcher",
+        "human-resources-and-talent-lead"
+      ],
+      [
+        "economist-and-market-researcher",
+        "investment-banker-and-financial-analyst"
+      ],
+      [
+        "economist-and-market-researcher",
+        "lawyer-and-legal-advocate"
+      ],
+      [
+        "economist-and-market-researcher",
+        "public-policy-and-social-worker"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "animator-and-game-designer"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "architect-and-spatial-designer"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "fashion-and-textile-designer"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "filmmaker-and-video-editor"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "interior-and-industrial-product-designer"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "marketing-and-brand-strategist"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "teacher-professor-and-educator"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "ui-ux-and-digital-product-designer"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "writer-author-and-journalist"
+      ],
+      [
+        "merchant-navy-and-marine-officer",
+        "armed-forces-and-defense-officer"
+      ],
+      [
+        "merchant-navy-and-marine-officer",
+        "commercial-pilot-and-aviation"
+      ],
+      [
+        "merchant-navy-and-marine-officer",
+        "diplomat-and-international-relations"
+      ],
+      [
+        "merchant-navy-and-marine-officer",
+        "supply-chain-and-operations-manager"
+      ],
+      [
+        "robotics-and-automation-engineer",
+        "ai-and-data-scientist"
+      ],
+      [
+        "robotics-and-automation-engineer",
+        "civil-and-structural-engineer"
+      ],
+      [
+        "robotics-and-automation-engineer",
+        "electrical-and-electronics-engineer"
+      ],
+      [
+        "robotics-and-automation-engineer",
+        "mechanical-and-automotive-engineer"
+      ],
+      [
+        "robotics-and-automation-engineer",
+        "software-and-web-developer"
+      ]
+    ],
+    "distributed": [
+      [
+        "agricultural-and-food-scientist",
+        "biotechnologist-and-geneticist"
+      ],
+      [
+        "agricultural-and-food-scientist",
+        "environmental-and-climate-scientist"
+      ],
+      [
+        "agricultural-and-food-scientist",
+        "nutritionist-and-dietitian"
+      ],
+      [
+        "ai-and-data-scientist",
+        "robotics-and-automation-engineer"
+      ],
+      [
+        "ai-and-data-scientist",
+        "software-and-web-developer"
+      ],
+      [
+        "animator-and-game-designer",
+        "filmmaker-and-video-editor"
+      ],
+      [
+        "animator-and-game-designer",
+        "graphic-designer-and-illustrator"
+      ],
+      [
+        "architect-and-spatial-designer",
+        "civil-and-structural-engineer"
+      ],
+      [
+        "architect-and-spatial-designer",
+        "fashion-and-textile-designer"
+      ],
+      [
+        "architect-and-spatial-designer",
+        "interior-and-industrial-product-designer"
+      ],
+      [
+        "armed-forces-and-defense-officer",
+        "athlete-coach-and-sports-manager"
+      ],
+      [
+        "armed-forces-and-defense-officer",
+        "commercial-pilot-and-aviation"
+      ],
+      [
+        "armed-forces-and-defense-officer",
+        "diplomat-and-international-relations"
+      ],
+      [
+        "armed-forces-and-defense-officer",
+        "merchant-navy-and-marine-officer"
+      ],
+      [
+        "athlete-coach-and-sports-manager",
+        "doctor-medicine-and-surgery"
+      ],
+      [
+        "athlete-coach-and-sports-manager",
+        "physiotherapist-and-sports-rehab"
+      ],
+      [
+        "biotechnologist-and-geneticist",
+        "stream-guide-science-pcm-and-pcb"
+      ],
+      [
+        "chartered-accountant-and-auditor",
+        "investment-banker-and-financial-analyst"
+      ],
+      [
+        "chartered-accountant-and-auditor",
+        "lawyer-and-legal-advocate"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "hotel-and-hospitality-manager"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "musician-and-sound-engineer"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "nutritionist-and-dietitian"
+      ],
+      [
+        "chef-and-culinary-arts-specialist",
+        "stream-guide-vocational-polytechnic-and-skill-tracks"
+      ],
+      [
+        "civil-and-structural-engineer",
+        "mechanical-and-automotive-engineer"
+      ],
+      [
+        "civil-and-structural-engineer",
+        "robotics-and-automation-engineer"
+      ],
+      [
+        "civil-services-and-public-administrator",
+        "economist-and-market-researcher"
+      ],
+      [
+        "civil-services-and-public-administrator",
+        "public-policy-and-social-worker"
+      ],
+      [
+        "commercial-pilot-and-aviation",
+        "merchant-navy-and-marine-officer"
+      ],
+      [
+        "cybersecurity-and-ethical-hacker",
+        "forensic-scientist-and-crime-analyst"
+      ],
+      [
+        "cybersecurity-and-ethical-hacker",
+        "software-and-web-developer"
+      ],
+      [
+        "dentist-and-oral-healthcare",
+        "doctor-medicine-and-surgery"
+      ],
+      [
+        "dentist-and-oral-healthcare",
+        "pharmacist-and-drug-researcher"
+      ],
+      [
+        "diplomat-and-international-relations",
+        "merchant-navy-and-marine-officer"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "nurse-and-patient-care-specialist"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "pharmacist-and-drug-researcher"
+      ],
+      [
+        "doctor-medicine-and-surgery",
+        "veterinarian-and-animal-care"
+      ],
+      [
+        "economist-and-market-researcher",
+        "environmental-and-climate-scientist"
+      ],
+      [
+        "economist-and-market-researcher",
+        "investment-banker-and-financial-analyst"
+      ],
+      [
+        "economist-and-market-researcher",
+        "public-policy-and-social-worker"
+      ],
+      [
+        "electrical-and-electronics-engineer",
+        "mechanical-and-automotive-engineer"
+      ],
+      [
+        "electrical-and-electronics-engineer",
+        "software-and-web-developer"
+      ],
+      [
+        "entrepreneur-and-startup-founder",
+        "marketing-and-brand-strategist"
+      ],
+      [
+        "entrepreneur-and-startup-founder",
+        "supply-chain-and-operations-manager"
+      ],
+      [
+        "fashion-and-textile-designer",
+        "interior-and-industrial-product-designer"
+      ],
+      [
+        "fashion-and-textile-designer",
+        "marketing-and-brand-strategist"
+      ],
+      [
+        "filmmaker-and-video-editor",
+        "musician-and-sound-engineer"
+      ],
+      [
+        "filmmaker-and-video-editor",
+        "writer-author-and-journalist"
+      ],
+      [
+        "forensic-scientist-and-crime-analyst",
+        "lawyer-and-legal-advocate"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "interior-and-industrial-product-designer"
+      ],
+      [
+        "graphic-designer-and-illustrator",
+        "ui-ux-and-digital-product-designer"
+      ],
+      [
+        "hotel-and-hospitality-manager",
+        "musician-and-sound-engineer"
+      ],
+      [
+        "human-resources-and-talent-lead",
+        "marketing-and-brand-strategist"
+      ],
+      [
+        "human-resources-and-talent-lead",
+        "psychologist-and-mental-health-counselor"
+      ],
+      [
+        "interior-and-industrial-product-designer",
+        "ui-ux-and-digital-product-designer"
+      ],
+      [
+        "investment-banker-and-financial-analyst",
+        "stream-guide-commerce-and-economics"
+      ],
+      [
+        "lawyer-and-legal-advocate",
+        "writer-author-and-journalist"
+      ],
+      [
+        "marketing-and-brand-strategist",
+        "supply-chain-and-operations-manager"
+      ],
+      [
+        "mechanical-and-automotive-engineer",
+        "robotics-and-automation-engineer"
+      ],
+      [
+        "merchant-navy-and-marine-officer",
+        "supply-chain-and-operations-manager"
+      ],
+      [
+        "nurse-and-patient-care-specialist",
+        "physiotherapist-and-sports-rehab"
+      ],
+      [
+        "nurse-and-patient-care-specialist",
+        "veterinarian-and-animal-care"
+      ],
+      [
+        "physiotherapist-and-sports-rehab",
+        "psychologist-and-mental-health-counselor"
+      ],
+      [
+        "psychologist-and-mental-health-counselor",
+        "teacher-professor-and-educator"
+      ],
+      [
+        "robotics-and-automation-engineer",
+        "software-and-web-developer"
+      ],
+      [
+        "software-and-web-developer",
+        "ui-ux-and-digital-product-designer"
+      ],
+      [
+        "stream-guide-commerce-and-economics",
+        "stream-guide-humanities-and-arts"
+      ],
+      [
+        "stream-guide-commerce-and-economics",
+        "stream-guide-vocational-polytechnic-and-skill-tracks"
+      ],
+      [
+        "stream-guide-humanities-and-arts",
+        "teacher-professor-and-educator"
+      ],
+      [
+        "stream-guide-humanities-and-arts",
+        "writer-author-and-journalist"
+      ],
+      [
+        "stream-guide-science-pcm-and-pcb",
+        "stream-guide-vocational-polytechnic-and-skill-tracks"
+      ]
+    ]
+  }
+}

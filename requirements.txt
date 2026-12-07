@@ -1,0 +1,7 @@
+numpy==2.5.5
+scikit-learn==1.9.1
+umap-learn==0.6.0
+onnxruntime==1.32.0
+tokenizers==0.23.3
+threadpoolctl==3.8.0
+google-genai==3.7.0

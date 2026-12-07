@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1416">
+    <link rel="icon" href="data:,">
+    <title>Career Atlas · 3D Career Explorer</title>
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div><h1>Career Atlas</h1><p>Explore paths after Class 10</p></div>
+      </div>
+      <div class="header-actions">
+        <span class="counts" id="counts"></span>
+        <button class="camera-button" id="camera-button" type="button" aria-pressed="false" disabled>
+          <span class="camera-icon" aria-hidden="true"></span><span id="camera-button-label">Enable camera</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="graph-area" aria-label="Interactive 3D career graph">
+        <div class="stage" id="stage">
+          <video id="webcam" autoplay muted playsinline hidden></video>
+          <div class="render-layer" id="render-layer" aria-hidden="true"></div>
+          <div class="labels" id="labels" aria-hidden="true"></div>
+          <div id="hand-pointer" class="hand-pointer" aria-hidden="true" hidden></div>
+          <div id="note-preview" class="note-preview" aria-hidden="true" hidden></div>
+
+          <div class="stage-top">
+            <div class="graph-heading"><h2>Decentralized graph</h2><p id="graph-summary"></p></div>
+          </div>
+
+          <div class="stage-bottom">
+            <div class="legend" id="legend" aria-label="Graph legend"></div>
+            <button type="button" id="reset-view" class="reset-view" title="Reset graph view"><span aria-hidden="true">⟳</span> Reset view</button>
+          </div>
+          <p id="graph-status" class="graph-status" role="status">Loading graph…</p>
+        </div>
+        <footer class="graph-footer">
+          <div><span id="camera-indicator" class="status-dot" aria-hidden="true"></span><span id="camera-status" role="status">Camera off</span></div>
+          <span id="input-guide">Drag to rotate · Scroll to zoom · Hover to preview</span>
+        </footer>
+      </section>
+
+      <aside class="sidebar" id="sidebar" aria-label="Career notes">
+        <section class="browser-panel" id="browser-panel">
+          <div class="panel-header">
+            <h2>Find a path</h2>
+            <label class="search-box"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search careers or streams" aria-label="Search careers or streams" autocomplete="off"></label>
+            <div class="filter-switch" aria-label="Filter by note type">
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="career" aria-pressed="false">Careers</button>
+              <button type="button" data-filter="guide" aria-pressed="false">Stream guides</button>
+            </div>
+          </div>
+          <p class="result-count" id="result-count" role="status"></p>
+          <ul class="note-list" id="note-list"></ul>
+        </section>
+        <section class="details" id="details" hidden>
+          <button class="back-button" id="back-button" type="button"><span aria-hidden="true">←</span> Back to paths</button>
+          <div id="detail-body"></div>
+        </section>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
